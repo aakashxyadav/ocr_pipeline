@@ -1,0 +1,38 @@
+Jaipur, Rajasthan
++91-9772719781 iaakashyadavv@gmail.com _ linkedin.com/in/aakash-yadav
+SUMMARY
+Motivated and detail-oriented Computer Science undergraduate with hands-on experience in backend development,
+web technologies, and cloud deployment. Passionate about building scalable software and continuously expanding
+technical knowledge.
+EXPERIENCE
+Associate Software Engineer (Intern) Jun 2025 — Aug 2025
+Better Software Remote
+— Developed an Al-powered lead generation system using Crew AI with multi-agent workflows.
+— Built Python-based backend services to integrate autonomous AI agents with external APIs.
+— Optimized agent logic and prompts to improve accuracy and scalability of the AI pipeline.
+EDUCATION
+B.Tech (Computer Science & Engineering), Amity University Rajasthan 2022 — 2026
+Jaipur, Rajasthan CGPA: 6.82
+Higher Secondary (12th), Achievers Public Sr. Sec. School 2021
+Alwar,Rajasthan Percentage: 97%
+Secondary (10th), Oswal Jain Sr. Sec. School 2019
+Alwar,Rajasthan Percentage: 92%
+SKILLS NT
+Languages: Java, Python, C, C++, JavaScript, SQL, NoSQL
+Developer Tools: VS Code, Android Studio, IntelliJ IDEA
+Frameworks/Technologies: React.js, Spring Boot, Django, REST APIs, MongoDB, MySQL,
+DevOps: Git, GitHub, Docker, Jenkins, Kubernetes
+PROJECTS
+Student Management System Apr 2025
+Web Application Project Remote
+— Built a full-stack student management system with Django and role-based access (admin/staff/student).
+— Implemented login authentication, dashboards, and secure access workflows.
+— Deployed on Render with PostgreSQL using environment variables for secure configuration.
+AI Resume Generator Jun 2025
+Al-Powered Resume Builder Web App Remote
+— Created an Al-based resume generator using React.js and Spring Boot to automate resume creation.
+— Integrated the Ollama LLM backend to interpret prompts and generate structured resume output.
+— Designed a responsive UI using DaisyUI for improved usability and accessibility.
+CERTIFICATIONS
+Python Programming — Udemy
+App Development Bootcamp — Udemy
